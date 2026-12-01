@@ -77,6 +77,14 @@ system faces, which still renders correctly.
 - A Vercel account (the free tier is genuinely enough for a bio link)
 - Klaviyo, only if you want the email capture
 
+## Licence
+
+MIT. Use it, change it, ship it for a client, charge for it. No attribution
+required, though a nod is always welcome.
+
+The fonts are the one exception: Fraunces and Inter are Google Fonts under the
+SIL Open Font License, and anything you swap in is yours to licence.
+
 ---
 
 ## Want this done for you?
