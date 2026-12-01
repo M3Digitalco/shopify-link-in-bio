@@ -1,0 +1,14 @@
+node_modules
+.next
+.DS_Store
+.vercel
+
+# Never commit real credentials; the example file documents what is needed.
+.env*
+!.env.example
+*.tsbuildinfo
+.shots/
+
+# Raw footage and reel renders: huge binaries, not source.
+Footage/
+dist/

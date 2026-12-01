@@ -1,0 +1,236 @@
+{
+  "brand": {
+    "name": "Your Brand",
+    "tagline": "One line on what you sell and who it is for.",
+    "logo": null,
+    "domain": "your-store.myshopify.com",
+    "colors": {
+      "brand": "17 17 17",
+      "accent": "255 193 94",
+      "surface": "250 250 250",
+      "elevated": "255 255 255",
+      "ink": "17 17 17",
+      "muted": "115 115 115",
+      "line": "17 17 17",
+      "onbrand": "255 255 255"
+    },
+    "background": "aurora",
+    "fonts": {
+      "display": {
+        "family": "Fraunces",
+        "stack": "'Times New Roman', Georgia, serif",
+        "localWoff2": null,
+        "localWoff": null,
+        "googleHref": "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&display=swap"
+      },
+      "body": {
+        "family": "Inter",
+        "stack": "-apple-system, BlinkMacSystemFont, system-ui, sans-serif",
+        "localWoff2": null,
+        "localWoff": null,
+        "googleHref": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      }
+    },
+    "locale": "en-AU",
+    "currencyCode": "AUD"
+  },
+  "utm": {
+    "enabled": true,
+    "source": "instagram",
+    "medium": "bio",
+    "campaign": "linktree"
+  },
+  "offer": {
+    "enabled": true,
+    "label": "Free shipping on orders over $100",
+    "code": null,
+    "endsAt": null
+  },
+  "links": [
+    {
+      "id": "shop",
+      "label": "Shop All",
+      "sublabel": "The full range",
+      "href": "https://your-store.myshopify.com/collections/all",
+      "style": "primary"
+    },
+    {
+      "id": "best",
+      "label": "Best Sellers",
+      "sublabel": "What people reorder",
+      "href": "https://your-store.myshopify.com/collections/best-sellers"
+    },
+    {
+      "id": "reviews",
+      "label": "Reviews",
+      "sublabel": "What customers say",
+      "href": "https://your-store.myshopify.com/pages/reviews"
+    }
+  ],
+  "collections": [
+    {
+      "id": "all",
+      "label": "All",
+      "handle": null
+    }
+  ],
+  "carousel": {
+    "collectionHandle": null,
+    "limit": 24
+  },
+  "bundle": {
+    "enabled": true,
+    "title": "Build your own mixed pack",
+    "slots": 3,
+    "collectionHandle": null,
+    "discount": {
+      "code": "BUNDLE3",
+      "percentOff": 10
+    }
+  },
+  "quiz": {
+    "enabled": true,
+    "title": "Find your match",
+    "questions": [
+      {
+        "id": "start",
+        "prompt": "Have you bought from us before?",
+        "weight": 1,
+        "options": [
+          {
+            "label": "First time here",
+            "handles": [
+              "starter-pack"
+            ]
+          },
+          {
+            "label": "I have a few favourites",
+            "handles": [
+              "best-sellers"
+            ]
+          },
+          {
+            "label": "I buy regularly",
+            "handles": [
+              "bundles"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "size",
+        "prompt": "How much are you after?",
+        "weight": 2,
+        "options": [
+          {
+            "label": "Just one to try",
+            "handles": [
+              "singles"
+            ]
+          },
+          {
+            "label": "A few to mix and match",
+            "handles": [
+              "bundles"
+            ]
+          },
+          {
+            "label": "Stock me up",
+            "handles": [
+              "bulk"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "who",
+        "prompt": "Who is it for?",
+        "weight": 2,
+        "options": [
+          {
+            "label": "Myself",
+            "handles": [
+              "best-sellers"
+            ]
+          },
+          {
+            "label": "A gift",
+            "handles": [
+              "gifts"
+            ]
+          },
+          {
+            "label": "The whole household",
+            "handles": [
+              "bulk"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "email": {
+    "enabled": true,
+    "heading": "Get 10% off your first order",
+    "subheading": "Join the list for new drops and restocks.",
+    "cta": "Get 10% off",
+    "klaviyoCompanyId": null,
+    "discountCode": "WELCOME10"
+  },
+  "socials": [
+    {
+      "label": "Instagram",
+      "href": "https://www.instagram.com/your-handle/"
+    }
+  ],
+  "footer": {
+    "credit": "Built by M3 AI",
+    "creditHref": "https://m3digital.com.au"
+  },
+  "copy": {
+    "shopHeading": "Shop the range",
+    "productCount": "{n} products",
+    "chooseOptions": "Choose options",
+    "soldOut": "Sold out",
+    "catalogueUnavailable": "Our products are taking a moment to load. Tap Shop All above to browse everything.",
+    "sheet": {
+      "options": "Options",
+      "quantity": "Quantity",
+      "addToCart": "Add to cart",
+      "soldOut": "Sold out"
+    },
+    "cart": {
+      "miniLabel": "View cart",
+      "title": "Your cart",
+      "close": "Close",
+      "empty": "No products in your cart yet.",
+      "total": "Total",
+      "shippingNote": "Shipping will be calculated at checkout",
+      "checkout": "Checkout",
+      "secureNote": "Secure checkout · encrypted & protected payments",
+      "discountApplied": "{code} applied at checkout"
+    },
+    "bundle": {
+      "intro": "Pick any {slots}. The discount applies automatically at checkout.",
+      "save": "Save {percent}% on any {slots}",
+      "picked": "{n}/{slots} chosen",
+      "pickMore": "Choose {n} more",
+      "add": "Add to cart",
+      "introNoDiscount": "Pick any {slots} and add them to your cart in one go.",
+      "pickAny": "Build your own {slots}-pack"
+    },
+    "quiz": {
+      "done": "Done",
+      "match": "Your match",
+      "addToCart": "Add to cart",
+      "restart": "Start over",
+      "noMatch": "Nothing in stock to recommend right now."
+    },
+    "email": {
+      "success": "You're on the list. Use this at checkout:",
+      "placeholder": "you@email.com",
+      "codeNote": "5% off your first order",
+      "successNoCode": "You're on the list. Keep an eye on your inbox."
+    }
+  }
+}

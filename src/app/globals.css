@@ -1,0 +1,65 @@
+/* Typefaces are declared in config/site.json and injected by layout.tsx, so
+   no font file is referenced here. The two variables below are the fallback
+   for a config that names no fonts: both stacks are system faces, so the
+   page renders correctly with nothing to download and nothing to licence. */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand: 122 78 255;
+  --accent: 255 193 94;
+  --surface: 8 7 12;
+  --elevated: 20 18 28;
+  --ink: 245 243 255;
+  --muted: 150 146 170;
+  --line: 10 10 10;
+  --onbrand: 255 255 255;
+  --font-display: 'Times New Roman', Georgia, serif;
+  --font-body: -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+}
+
+html,
+body {
+  background: rgb(var(--surface));
+  color: rgb(var(--ink));
+  -webkit-font-smoothing: antialiased;
+  overscroll-behavior-y: none;
+}
+
+body {
+  /* Instagram's in-app browser reports a taller viewport than it paints. */
+  min-height: 100svh;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .glass {
+    background: rgb(var(--elevated) / 0.72);
+    backdrop-filter: blur(18px) saturate(140%);
+    -webkit-backdrop-filter: blur(18px) saturate(140%);
+  }
+  .safe-bottom {
+    padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 0.75rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
